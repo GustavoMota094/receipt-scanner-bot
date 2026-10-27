@@ -1,0 +1,29 @@
+# Environment variables and credentials (NEVER COMMIT)
+.env
+*.env
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Temporary processing files and media
+temp_processing/
+*.jpg
+*.jpeg
+*.png
+*.pdf
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# IDE / Editor settings
+.vscode/
+.idea/
